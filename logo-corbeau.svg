@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" fill="none">
+  <!-- Fond blanc pur isolé avec bordure subtile optionnelle -->
+  <rect width="120" height="120" rx="28" fill="#FFFFFF"/>
+  <!-- Bec supérieur et inférieur (gris ardoise et gris moyen) -->
+  <polygon points="22,37 34,32 36,36" fill="#5C5C5C"/>
+  <polygon points="22,37 36,36 34,39" fill="#1E293B"/>
+  <!-- Tête et calotte à facettes (du noir au gris) -->
+  <polygon points="34,32 43,29 40,34 34,32" fill="#5C5C5C"/>
+  <polygon points="43,29 50,33 48,36 40,34" fill="#0F172A"/>
+  <polygon points="34,32 40,34 38,39 36,36" fill="#090D16"/>
+  <!-- Oeil géométrique -->
+  <polygon points="38,34 40.5,33.2 40,34.8" fill="#94A3B8"/>
+  <!-- Joue et nuque -->
+  <polygon points="40,34 48,36 45,48 38,39" fill="#334155"/>
+  <polygon points="48,36 50,33 55,43 46,48" fill="#0F172A"/>
+  <!-- Gorge et poitrail facettés -->
+  <polygon points="34,39 38,39 42,42 35,52" fill="#090D16"/>
+  <polygon points="38,39 45,48 37,61 34,52" fill="#334155"/>
+  <polygon points="42,42 45,48 45,56 37,61" fill="#1E293B"/>
+  <!-- Ventre (noir profond) -->
+  <polygon points="37,61 45,56 51,66 74,77 69,77 58,80 43,70" fill="#090D16"/>
+  <!-- Aile pliée avec séparation blanche géométrique (noir à gris) -->
+  <polygon points="48,50 56,45 64,49 72,57 55,58" fill="#5C5C5C"/>
+  <polygon points="48,50 55,58 72,57 56,59" fill="#334155"/>
+  <polygon points="48,50 56,59 66,70 52,64 46,56" fill="#0F172A"/>
+  <polygon points="56,59 72,57 84,68 78,67 62,57" fill="#1E293B"/>
+  <polygon points="56,59 80,71 95,81 66,70" fill="#090D16"/>
+  <polygon points="72,66 81,69 95,81 88,77" fill="#334155"/>
+  <!-- Queue facettée (noir, ardoise et gris moyen) -->
+  <polygon points="71,73 85,78 98,91 91,91 81,79" fill="#5C5C5C"/>
+  <polygon points="71,73 81,79 91,91 82,89" fill="#0F172A"/>
+  <polygon points="71,73 82,89 75,78" fill="#090D16"/>
+  <!-- Pattes minimalistes -->
+  <polygon points="49,74 56,78 57,81 48,91 40,91 43,89 47,89 53,82" fill="#090D16"/>
+  <polygon points="57,76 63,79 64,81 58,89 63,91 49,91 52,89 55,89 60,82" fill="#090D16"/>
+</svg>
