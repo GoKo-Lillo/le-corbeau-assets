@@ -12,3 +12,8 @@ Ressources graphiques publiques pour la charte **Le corbeau** (emails automatis�
   `https://raw.githubusercontent.com/GoKo-Lillo/le-corbeau-assets/main/logo-corbeau.svg`
 - **Logo Haute Définition (JPG)** :
   `https://raw.githubusercontent.com/GoKo-Lillo/le-corbeau-assets/main/logo-le-corbeau.jpg`
+
+## Illustrations d'accroche (veille EVA)
+
+13 bannières libres de droits (CC0 / domaine public) dans [`illustrations/`](illustrations/README.md), utilisées par la veille hebdomadaire EVA :
+`https://raw.githubusercontent.com/GoKo-Lillo/le-corbeau-assets/main/illustrations/<id>.jpg`
